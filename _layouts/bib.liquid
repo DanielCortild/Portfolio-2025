@@ -7,7 +7,8 @@
 {% endif %}
 
 <div class="row publication-entry" data-publication-type="{{ publication_type }}" data-publication-search="{{ entry.bibtex | strip_html | escape }}">
-  {% if site.enable_publication_thumbnails and (entry.abbr or entry.preview) %}
+  {% comment %} The thumbnail column is always there, so entries without an image line up with the others. {% endcomment %}
+  {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr thumbnail">
       {%- if entry.abbr -%}
         {%- if site.data.venues[entry.abbr] -%}
@@ -54,7 +55,7 @@
   <!-- Entry bib key -->
   <div
     id="{{ entry.key }}"
-    class="{% if site.enable_publication_thumbnails and (entry.abbr or entry.preview) %}col-sm-10{% else %}col-sm-12{% endif %}"
+    class="{% if site.enable_publication_thumbnails %}col-sm-10{% else %}col-sm-12{% endif %}"
   >
     <!-- Title -->
     <div class="title">
@@ -191,7 +192,7 @@
       {% include hook/bib.liquid %}
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
-    {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" and entry.type != 'presentation' %}, {% else %}
+    {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" and entry.type != 'presentation' %}, {% elsif entrytype_text != "" %}
 						<br /> {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
