@@ -12,7 +12,7 @@ nav_order: 3
 
 The following is a list of my most recent and upcoming talks and presentations:
 
-- **23rd Conference on Advanced in Continuous Optimization (EUROPT)**, Linz, Austria. July 2026.[[Slides](/assets/pdf/presentations/2026_EUROPT_Cortild.pdf)]
+- **23rd Conference on Advanced in Continuous Optimization (EUROPT)**, Linz, Austria. July 2026. [[Slides](/assets/pdf/presentations/2026_EUROPT_Cortild.pdf)]
 
 - **4TU+.AMI Event**, Groningen, Netherlands. June 2026. [[Slides](/assets/pdf/presentations/2026_4TU+.AMI_Cortild.pdf)]
 
@@ -28,9 +28,7 @@ The following is a list of my most recent and upcoming talks and presentations:
 
 - **Benelux Meeting on Systems and Control 2025**, Egmond aan Zee, Netherlands. March 2025. [[Abstract](https://beneluxmeeting.nl/2025/uploads/papers/boa.pdf#page=97), [Slides](/assets/pdf/presentations/2025_Benelux_Cortild.pdf)]
 
-- **Programme Gaspard Monge pour l’Optimisation (PGMO) Days 2024**, Paris, France. November
-  2024
-  [[Abstract](https://www.fondation-hadamard.fr/media/filer_public/e7/bb/e7bbbcfd-6932-4748-9983-9c281ecccf5e/pgmo-2024-booklet1.pdf#page=52), [Slides](/assets/pdf/presentations/2024_PGMO_Cortild.pdf)]
+- **Programme Gaspard Monge pour l’Optimisation (PGMO) Days 2024**, Paris, France. November 2024. [[Abstract](https://www.fondation-hadamard.fr/media/filer_public/e7/bb/e7bbbcfd-6932-4748-9983-9c281ecccf5e/pgmo-2024-booklet1.pdf#page=52), [Slides](/assets/pdf/presentations/2024_PGMO_Cortild.pdf)]
 
 - **21st Conference on Advanced in Continuous Optimization (EUROPT)**, Lund, Sweden. June 2024. [[Slides](/assets/pdf/presentations/2024_EUROPT_Cortild.pdf)]
 
