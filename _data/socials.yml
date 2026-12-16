@@ -2,13 +2,13 @@
 # the commented lines are the default social media links supported by the template
 # the socials will be displayed in the order they are defined here
 
-email: daniel.cortild@maths.ox.ac.uk # your email address
-github_username: DanielCortild # your GitHub user name
-linkedin_username: daniel-cortild # your LinkedIn user name
-orcid_id: 0000-0002-3278-1716 # your ORCID ID
-scholar_userid: eKYnuOwAAAAJ # your Google Scholar ID
-research_gate_profile: Daniel-Cortild-2 # your profile on ResearchGate
-scopus_id: 58871469400 # your profile on Scopus
+email: daniel.cortild@maths.ox.ac.uk
+github_username: DanielCortild
+linkedin_username: daniel-cortild
+orcid_id: "0000-0002-3278-1716"
+scholar_userid: eKYnuOwAAAAJ
+research_gate_profile: Daniel-Cortild-2
+scopus_id: "58871469400"
 
 # acm_id: # your dl.acm.org/profile/id
 # blogger_url: # your blogger URL

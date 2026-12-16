@@ -8,7 +8,8 @@
     <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
   {% endif %}
   {% if site.last_updated %}
-    Last updated on {{ 'now' | date: '%B %d, %Y' }}.
+    {% comment %} _data/content.yml is written by Research Overview each time the content changes. {% endcomment %}
+    Last updated on {{ site.data.content.updated_at | default: 'now' | date: '%B %d, %Y' }}.
   {% endif %}
 {% endcapture %}
 
