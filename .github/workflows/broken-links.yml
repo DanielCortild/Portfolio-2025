@@ -1,19 +1,10 @@
 name: Check for broken links
 
+# Checks the links written in the site's sources. It runs on pull requests that change them and once a
+# week, not on every push to main: Research Overview commits content there, and an outside site that
+# is down for a day shouldn't email on each publish. Sites that refuse automated checkers (HTTP 403 or
+# 429) are not counted as broken; hosts known to block every checker are listed in .lycheeignore.
 on:
-  push:
-    branches:
-      - master
-      - main
-    paths:
-      - "assets/**"
-      - "**.html"
-      - "**.js"
-      - "**.liquid"
-      - "**/*.md"
-      - "**.yml"
-      - "!.github/workflows/prettier.yml"
-      - "!lighthouse_results/**"
   pull_request:
     branches:
       - master
@@ -25,8 +16,13 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "**.bib"
+      - ".lycheeignore"
       - "!.github/workflows/prettier.yml"
       - "!lighthouse_results/**"
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
 
 jobs:
   link-checker:
@@ -40,7 +36,9 @@ jobs:
           fail: true
           # removed md files that include liquid tags
           args: |
-            --user-agent 'curl/7.54' 
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+            --accept '200..=299,403,429'
+            --max-retries 3
             --exclude-path README.md 
             --exclude-path _pages/404.md 
             --exclude 'assets/*'
