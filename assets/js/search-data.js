@@ -121,6 +121,9 @@ ninja.data = [{
           section: "News",},{id: "news-my-recent-work-with-coralia-cartis-on-smoothed-analysis-in-continuous-optimization-is-available-on-arxiv",
           title: '📝 My recent work with Coralia Cartis on Smoothed Analysis in Continuous Optimization...',
           description: "",
+          section: "News",},{id: "news-my-recent-work-with-lucas-ketels-on-exact-rates-for-proximal-gradient-descent-under-pl-is-available-on-arxiv",
+          title: '📝 My recent work with Lucas Ketels on Exact Rates for (Proximal) Gradient...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
