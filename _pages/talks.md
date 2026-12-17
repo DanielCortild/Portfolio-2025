@@ -12,6 +12,8 @@ nav_order: 3
 
 The following is a list of my most recent and upcoming talks and presentations:
 
+- **Programme Gaspard Monge pour l’Optimisation (PGMO) Days 2026**, Paris, France. November 2026. [[Abstract](https://fondation-hadamard.fr/media/filer_public/e0/ff/e0ffcacd-2578-4f27-8cab-3b284834dac5/book_of_abstracts_pgmoday_2026.pdf#page=72), [Slides](/assets/pdf/presentations/2026_2026_pgmo_cortild.pdf)]
+
 - **23rd Conference on Advanced in Continuous Optimization (EUROPT)**, Linz, Austria. July 2026. [[Slides](/assets/pdf/presentations/2026_EUROPT_Cortild.pdf)]
 
 - **4TU+.AMI Event**, Groningen, Netherlands. June 2026. [[Slides](/assets/pdf/presentations/2026_4TU+.AMI_Cortild.pdf)]
