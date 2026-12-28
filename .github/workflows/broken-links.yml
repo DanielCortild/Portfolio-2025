@@ -4,6 +4,8 @@ name: Check for broken links
 # week, not on every push to main: Research Overview commits content there, and an outside site that
 # is down for a day shouldn't email on each publish. Sites that refuse automated checkers (HTTP 403 or
 # 429) are not counted as broken; hosts known to block every checker are listed in .lycheeignore.
+# Only dead links fail the check (and so send an email); timeouts and server errors are listed in the
+# run's report. .github/scripts/link_report.py tells them apart.
 on:
   pull_request:
     branches:
@@ -31,9 +33,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Link Checker 🔗
+        id: lychee
         uses: lycheeverse/lychee-action@v2.1.0
         with:
-          fail: true
+          # the next step decides whether the check fails
+          fail: false
+          format: json
+          output: lychee/out.json
           # removed md files that include liquid tags
           args: |
             --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
@@ -45,3 +51,6 @@ jobs:
             --verbose 
             --no-progress './**/*.md' './**/*.html' 
             --insecure
+
+      - name: Report dead links 📋
+        run: python3 .github/scripts/link_report.py lychee/out.json "${{ steps.lychee.outputs.exit_code }}"
